@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Setup – MedRec Portal</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="wrap header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Setup Guide</h1>
+        <p class="sub">Publish portal + add unlock links to Google Forms confirmation messages</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="./index.html">Home</a>
+      <a href="./pre.html">Pre‑Quiz</a>
+      <a href="./training.html">Training</a>
+      <a href="./post.html">Post‑Quiz</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>1) Publish free on GitHub Pages</h2>
+      <ol>
+        <li>Create a GitHub repository named <code>medrec-training</code>.</li>
+        <li>Upload these files: <code>index.html</code>, <code>pre.html</code>, <code>training.html</code>, <code>post.html</code>, <code>styles.css</code>, <code>app.js</code>, <code>SETUP.html</code>.</li>
+        <li>Repo → Settings → Pages → Deploy from branch → <code>main</code> / root.</li>
+        <li>Copy your live URL (example): <code>https://YOURNAME.github.io/medrec-training</code></li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>2) Add unlock links to Google Forms</h2>
+      <p class="muted">This is what enforces the order.</p>
+      <div class="grid">
+        <div class="pill">
+          <h3>Pre‑Quiz confirmation message</h3>
+          <p>In the Pre‑Quiz form: Settings → Presentation → Confirmation message:</p>
+          <div class="code">Thank you. Click here to start the training: YOUR_SITE_URL/training.html?pre=done</div>
+        </div>
+        <div class="pill">
+          <h3>Post‑Quiz confirmation message</h3>
+          <p>Optional (nice UX):</p>
+          <div class="code">Thank you. Return to portal: YOUR_SITE_URL/index.html</div>
+        </div>
+      </div>
+      <p class="note small"><b>Important:</b> Replace <span class="code">YOUR_SITE_URL</span> with your actual GitHub Pages site URL.</p>
+    </section>
+
+    <section class="card">
+      <h2>3) Results (pre vs post)</h2>
+      <p class="muted">You already have two response sheets (PRE and POST). Create a master sheet and use email as the key to match learners.</p>
+      <ul>
+        <li>Use <b>IMPORTRANGE</b> to import each response sheet into tabs <b>Pre_Data</b> and <b>Post_Data</b>.</li>
+        <li>In a <b>Results</b> tab, use <b>XLOOKUP</b> (or VLOOKUP) to bring Pre score and Post score side-by-side.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Limitations (honest)</h2>
+      <p class="muted">This portal enforces flow on the user’s browser/device. A user could bypass by opening pages directly on a new device or clearing browser storage. For strict enforcement (audit-grade), you need a login-based platform (LMS or backend).</p>
+    </section>
+  </main>
+</body>
+</html>

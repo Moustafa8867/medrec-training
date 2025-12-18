@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedRec Training Portal</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="wrap header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Medication Reconciliation Training Portal</h1>
+        <p class="sub">Pre‑Quiz → Training Slides → Post‑Quiz (locked until completed) • Free hosting (GitHub Pages)</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="./pre.html">Pre‑Quiz</a>
+      <a href="./training.html">Training</a>
+      <a href="./post.html">Post‑Quiz</a>
+      <a href="./SETUP.html">Setup</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Start here</h2>
+      <p>This portal enforces the order:</p>
+      <div class="grid">
+        <div class="pill">
+          <h3>1) Pre‑Quiz</h3>
+          <p>Complete the 10 MCQs first. This unlocks the training slides.</p>
+        </div>
+        <div class="pill">
+          <h3>2) Training slides</h3>
+          <p>Work through the detailed training deck. Finishing unlocks the Post‑Quiz.</p>
+        </div>
+      </div>
+      <div class="pill" style="margin-top:12px">
+        <h3>3) Post‑Quiz</h3>
+        <p>Same 10 MCQs to measure improvement.</p>
+      </div>
+
+      <div class="btnrow">
+        <a class="btn primary" href="./pre.html">Start Pre‑Quiz</a>
+        <a class="btn" href="./training.html">Go to Training</a>
+        <a class="btn" href="./post.html">Go to Post‑Quiz</a>
+      </div>
+
+      <p class="note small"><b>Note:</b> “Locked” is enforced by the website using your browser (localStorage + special unlock links). This is not cryptographically secure, but it is practical for staff training flow on a simple free platform.</p>
+    </section>
+
+    <section class="card">
+      <h2>Admin tracking</h2>
+      <p class="muted">All completions and scores are tracked in your Google Forms response sheets (Pre and Post). Use the comparison sheet instructions in SETUP.</p>
+    </section>
+
+    <footer class="footer wrap">
+      <p class="muted">Portal: static site • Quizzes: Google Forms • Results: Google Sheets</p>
+    </footer>
+  </main>
+</body>
+</html>

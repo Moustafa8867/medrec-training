@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Training Slides – Medication Reconciliation</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="training">
+  <header class="wrap header">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Training Slides</h1>
+        <p class="sub">Unlocked after Pre‑Quiz • Use ← → keys or buttons to navigate.</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="./index.html">Home</a>
+      <a href="./pre.html">Pre‑Quiz</a>
+      <a href="./post.html">Post‑Quiz</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div id="gate"></div>
+
+    <div class="card" id="main">
+      <h2>Medication Reconciliation — Detailed Training Deck</h2>
+      <p class="muted">Work through the slides. Finishing will unlock the Post‑Quiz.</p>
+
+      <div class="slideShell" role="region" aria-label="Training slides">
+        <div class="slideTop">
+          <div class="progress" id="progress">Slide</div>
+          <div class="kpi">
+            <span class="badge ok">Goal: safer transitions</span>
+            <span class="badge warn">High risk: admission/transfer/discharge</span>
+          </div>
+        </div>
+
+        <div class="slideBody">
+
+          <!-- SLIDE 1 -->
+          <section data-slide>
+            <h3 class="slideTitle">1) Why this exists (the problem)</h3>
+            <p>Medication errors spike when patients move between care settings. A small mismatch (dose, frequency, duplication, omission) can become a big clinical problem.</p>
+            <ul>
+              <li>Common outcomes: adverse drug events, readmissions, delayed therapy, patient harm.</li>
+              <li>Root cause: incomplete medication history + poor communication.</li>
+            </ul>
+          </section>
+
+          <!-- SLIDE 2 -->
+          <section data-slide>
+            <h3 class="slideTitle">2) Definition</h3>
+            <p><b>Medication Reconciliation</b> is a structured process to ensure accurate and complete medication information transfer at interfaces of care.</p>
+            <div class="pill">
+              <b>Simple version:</b> “We build the best medication list, compare it with what we’re ordering, fix differences on purpose, and communicate the final list clearly.”
+            </div>
+          </section>
+
+          <!-- SLIDE 3 -->
+          <section data-slide>
+            <h3 class="slideTitle">3) Vulnerable moments</h3>
+            <div class="grid">
+              <div class="pill"><b>Admission</b><br><span class="muted">Most incomplete histories happen here.</span></div>
+              <div class="pill"><b>Internal transfer</b><br><span class="muted">Orders may be rewritten/changed.</span></div>
+              <div class="pill"><b>External transfer</b><br><span class="muted">Different systems + documentation.</span></div>
+              <div class="pill"><b>Discharge</b><br><span class="muted">Most communication failures happen here.</span></div>
+            </div>
+          </section>
+
+          <!-- SLIDE 4 -->
+          <section data-slide>
+            <h3 class="slideTitle">4) BPMH (Best Possible Medication History)</h3>
+            <p>BPMH is not “what’s written somewhere.” It’s the most accurate list you can build from multiple sources.</p>
+            <ul>
+              <li>Prescribed meds</li>
+              <li>Non‑prescribed meds</li>
+              <li>OTC / herbal</li>
+              <li>PRN (“as needed”)</li>
+              <li>Recreational meds (when relevant)</li>
+            </ul>
+          </section>
+
+          <!-- SLIDE 5 -->
+          <section data-slide>
+            <h3 class="slideTitle">5) BPMH sources (verify with &gt;1 source)</h3>
+            <ul>
+              <li>Patient / family interview</li>
+              <li>Medication vials / photos / written list</li>
+              <li>Previous discharge summaries / clinic notes</li>
+              <li>Hospital records / pharmacy profiles (if available)</li>
+            </ul>
+            <div class="note"><b>Rule of thumb:</b> If only one source was used, assume you missed something.</div>
+          </section>
+
+          <!-- SLIDE 6 -->
+          <section data-slide>
+            <h3 class="slideTitle">6) Timing expectations</h3>
+            <div class="pill">
+              <ul>
+                <li>Obtain BPMH as early as possible (often within 24 hours of admission).</li>
+                <li>Reconcile promptly before medication orders cause harm.</li>
+                <li>At transfer/discharge: reconcile again because the context changes.</li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- SLIDE 7 -->
+          <section data-slide>
+            <h3 class="slideTitle">7) The 6-step workflow</h3>
+            <ol>
+              <li><b>Collect</b> BPMH</li>
+              <li><b>Verify</b> BPMH (multiple sources)</li>
+              <li><b>Compare</b> BPMH vs current orders</li>
+              <li><b>Clarify</b> differences: intentional vs unintentional</li>
+              <li><b>Correct</b> orders + document rationale</li>
+              <li><b>Communicate</b> final list (team + patient)</li>
+            </ol>
+          </section>
+
+          <!-- SLIDE 8 -->
+          <section data-slide>
+            <h3 class="slideTitle">8) Intentional vs unintentional discrepancies</h3>
+            <div class="grid">
+              <div class="pill">
+                <b>Intentional</b>
+                <ul>
+                  <li>Change is clinically justified</li>
+                  <li>Documented clearly</li>
+                  <li>Communicated to next provider / patient</li>
+                </ul>
+              </div>
+              <div class="pill">
+                <b>Unintentional</b>
+                <ul>
+                  <li>Omission, duplication, wrong dose/frequency</li>
+                  <li>Usually not documented</li>
+                  <li>Needs action now</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <!-- SLIDE 9 -->
+          <section data-slide>
+            <h3 class="slideTitle">9) Roles & responsibilities (typical model)</h3>
+            <ul>
+              <li><b>Treating physician:</b> reconciles BPMH with orders; makes clinical decisions.</li>
+              <li><b>Pharmacist:</b> supports BPMH verification, flags discrepancies, ensures resolution before dispensing when applicable.</li>
+              <li><b>Nurse:</b> supports history collection, administration safety checks, and patient education (especially at discharge).</li>
+            </ul>
+            <p class="muted small">Adapt to your local policy, but keep accountability explicit.</p>
+          </section>
+
+          <!-- SLIDE 10 -->
+          <section data-slide>
+            <h3 class="slideTitle">10) High-risk medication classes (examples)</h3>
+            <div class="grid">
+              <div class="pill"><b>Anticoagulants</b><br><span class="muted">Warfarin/DOACs, heparins</span></div>
+              <div class="pill"><b>Insulins</b><br><span class="muted">Dose/frequency errors common</span></div>
+              <div class="pill"><b>Opioids & sedatives</b><br><span class="muted">Duplication and oversedation risk</span></div>
+              <div class="pill"><b>Antiepileptics</b><br><span class="muted">Omissions can trigger seizures</span></div>
+            </div>
+            <p class="muted small">Add your local “high-alert meds” list if you have one.</p>
+          </section>
+
+          <!-- SLIDE 11 -->
+          <section data-slide>
+            <h3 class="slideTitle">11) Case scenario A (Admission)</h3>
+            <p><b>Scenario:</b> Patient arrives with “I take BP meds” and no list.</p>
+            <ul>
+              <li>Do interview + family call if needed</li>
+              <li>Ask for photos of medications</li>
+              <li>Check prior visits/discharge summaries</li>
+              <li>Document uncertainty and follow-up plan</li>
+            </ul>
+          </section>
+
+          <!-- SLIDE 12 -->
+          <section data-slide>
+            <h3 class="slideTitle">12) Case scenario B (Discharge)</h3>
+            <p><b>Scenario:</b> In-hospital meds include new antibiotic and adjusted insulin regimen.</p>
+            <ul>
+              <li>Ensure the discharge list clearly states: what to continue, stop, start, and why.</li>
+              <li>Confirm patient understanding (teach-back).</li>
+              <li>Ensure follow-up plan is communicated.</li>
+            </ul>
+            <div class="note"><b>Teach-back:</b> “Please tell me how you will take these medicines at home.”</div>
+          </section>
+
+          <!-- SLIDE 13 -->
+          <section data-slide>
+            <h3 class="slideTitle">13) Common failure modes (and fixes)</h3>
+            <div class="grid">
+              <div class="pill"><b>Omissions</b><br><span class="muted">Fix: multi-source BPMH + checklist.</span></div>
+              <div class="pill"><b>Duplications</b><br><span class="muted">Fix: compare brand/generic, same class meds.</span></div>
+              <div class="pill"><b>Wrong dose/frequency</b><br><span class="muted">Fix: verify strength + regimen from sources.</span></div>
+              <div class="pill"><b>Poor discharge communication</b><br><span class="muted">Fix: clear list + teach-back + written plan.</span></div>
+            </div>
+          </section>
+
+          <!-- SLIDE 14 -->
+          <section data-slide>
+            <h3 class="slideTitle">14) Minimum documentation checklist</h3>
+            <ul>
+              <li>BPMH sources used</li>
+              <li>Final reconciled medication list</li>
+              <li>All changes + rationale (stop/start/change dose)</li>
+              <li>Patient counseling done (especially discharge)</li>
+              <li>Handover communication to next team/provider</li>
+            </ul>
+          </section>
+
+          <!-- SLIDE 15 -->
+          <section data-slide>
+            <h3 class="slideTitle">15) Quick recap</h3>
+            <div class="pill">
+              <ul>
+                <li><b>Prevents harm</b> during transitions.</li>
+                <li><b>BPMH</b> must be accurate and verified.</li>
+                <li><b>Compare</b> BPMH vs orders and resolve discrepancies.</li>
+                <li><b>Communicate</b> the final list clearly.</li>
+              </ul>
+            </div>
+            <p class="muted">Click “Finish training” to unlock the Post‑Quiz.</p>
+          </section>
+
+          <!-- Done box -->
+          <div id="doneBox" style="display:none;margin-top:14px">
+            <div class="note">
+              <b>Training completed ✅</b><br>
+              The Post‑Quiz is now unlocked on this device/browser.
+              <div class="btnrow" style="margin-top:10px">
+                <a class="btn primary" href="./post.html?training=done">Go to Post‑Quiz</a>
+                <a class="btn" href="./index.html">Back to home</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="slideNav">
+          <button class="btn" id="prevBtn" type="button">Previous</button>
+          <button class="btn primary" id="nextBtn" type="button">Next</button>
+        </div>
+      </div>
+
+      <p class="muted small" style="margin-top:10px">
+        Admin tip: If you want “harder” enforcement, you’ll need an LMS or backend login system. This version is the best free, no‑billing approach.
+      </p>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
